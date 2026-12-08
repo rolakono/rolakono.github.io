@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Shadow in Room 13 | English A2–B1</title>
+<style>
+  :root {
+    --ink: #f4f1f7;
+    --muted: #c7bdce;
+    --panel: rgba(27, 24, 39, .88);
+    --accent: #c6a5ff;
+    --accent2: #8de0c2;
+    --danger: #ff9baf;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--ink);
+    font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+    background:
+      radial-gradient(circle at 15% 15%, rgba(111,72,145,.28), transparent 30%),
+      radial-gradient(circle at 85% 80%, rgba(36,105,100,.20), transparent 28%),
+      linear-gradient(135deg, #100e19, #211a2b 55%, #101923);
+    line-height: 1.65;
+  }
+  .wrap { width: min(920px, 92%); margin: 0 auto; padding: 42px 0 56px; }
+  header { text-align: center; margin-bottom: 28px; }
+  .eyebrow { color: var(--accent2); text-transform: uppercase; letter-spacing: .19em; font-size: .75rem; font-weight: 800; }
+  h1 { font-family: Georgia, serif; font-size: clamp(2.3rem, 7vw, 4.3rem); line-height: 1.05; margin: 12px 0; }
+  .subtitle { color: var(--muted); margin: 0; }
+  .meta { display: flex; gap: 9px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+  .pill { border: 1px solid #51465f; border-radius: 999px; padding: 5px 12px; color: #e3d7f2; font-size: .82rem; }
+  .panel { background: var(--panel); border: 1px solid #51465f; border-radius: 20px; padding: clamp(20px, 4vw, 34px); box-shadow: 0 18px 55px #0005; }
+  h2 { font-family: Georgia, serif; margin: 0 0 8px; font-size: 1.65rem; }
+  .directions { color: var(--muted); margin: 0 0 20px; }
+  .story { font-size: 1.06rem; line-height: 2.15; }
+  select {
+    color: #211a2b; background: #f4effa; border: 2px solid #c6a5ff;
+    border-radius: 8px; padding: 5px 28px 5px 9px; margin: 0 3px;
+    font: inherit; font-size: .94rem; cursor: pointer; max-width: 100%;
+  }
+  select:focus, button:focus { outline: 3px solid #8de0c2; outline-offset: 3px; }
+  select.correct { border-color: #65d5a9; background: #e5fff3; }
+  select.incorrect { border-color: #ef7892; background: #fff0f3; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+  button { border: 0; border-radius: 10px; padding: 11px 17px; font-weight: 750; font-size: .95rem; cursor: pointer; }
+  .primary { background: var(--accent); color: #21152e; }
+  .secondary { background: #393044; color: var(--ink); border: 1px solid #655873; }
+  .result { margin-top: 18px; min-height: 30px; font-weight: 700; }
+  .hint { color: var(--muted); font-size: .9rem; margin-top: 15px; }
+  .grammar { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grammar div { background: #ffffff0a; border-radius: 12px; padding: 13px 15px; color: var(--muted); font-size: .9rem; }
+  .grammar strong { display: block; color: var(--accent2); margin-bottom: 3px; }
+  footer { text-align: center; color: #a99db4; font-size: .8rem; margin-top: 22px; }
+  @media (max-width: 600px) { .grammar { grid-template-columns: 1fr; } .story { font-size: 1rem; line-height: 2.3; } select { margin: 3px 1px; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="eyebrow">A short horror story · English practice</div>
+    <h1>The Shadow in Room 13</h1>
+    <p class="subtitle">Read carefully. Choose the correct verb form and uncover what happened.</p>
+    <div class="meta">
+      <span class="pill">Level A2–B1</span><span class="pill">Simple Past</span><span class="pill">Past Progressive</span><span class="pill">18 gaps</span>
+    </div>
+  </header>
+
+  <section class="panel">
+    <h2>📖 The story</h2>
+    <p class="directions">Complete each gap with the correct form of the verb in brackets. Use the dropdown lists.</p>
+    <div class="story">
+      It was a cold Friday night. Emma
+      <select data-answer="was walking"><option value="">Choose...</option><option>walked</option><option>was walking</option><option>were walking</option></select>
+      (walk) home when she
+      <select data-answer="heard"><option value="">Choose...</option><option>was hearing</option><option>heard</option><option>hears</option></select>
+      (hear) a strange noise behind an old hotel. The wind
+      <select data-answer="was blowing"><option value="">Choose...</option><option>blew</option><option>was blowing</option><option>were blowing</option></select>
+      (blow), and the rain
+      <select data-answer="was falling"><option value="">Choose...</option><option>fell</option><option>was falling</option><option>were falling</option></select>
+      (fall) heavily.
+
+      She
+      <select data-answer="stopped"><option value="">Choose...</option><option>was stopping</option><option>stopped</option><option>stop</option></select>
+      (stop) and looked at the building. A light
+      <select data-answer="was shining"><option value="">Choose...</option><option>shone</option><option>was shining</option><option>were shining</option></select>
+      (shine) in Room 13, although the hotel
+      <select data-answer="closed"><option value="">Choose...</option><option>was closing</option><option>closed</option><option>close</option></select>
+      (close) ten years ago.
+
+      Suddenly, a phone
+      <select data-answer="rang"><option value="">Choose...</option><option>was ringing</option><option>rang</option><option>ring</option></select>
+      (ring) inside her bag. It was an unknown number. While Emma
+      <select data-answer="was listening"><option value="">Choose...</option><option>listened</option><option>was listening</option><option>were listening</option></select>
+      (listen), a quiet voice whispered, “Don't go inside.”
+
+      Emma
+      <select data-answer="turned"><option value="">Choose...</option><option>was turning</option><option>turned</option><option>turn</option></select>
+      (turn) around, but nobody
+      <select data-answer="was standing"><option value="">Choose...</option><option>stood</option><option>was standing</option><option>were standing</option></select>
+      (stand) behind her. Then the hotel door
+      <select data-answer="opened"><option value="">Choose...</option><option>was opening</option><option>opened</option><option>open</option></select>
+      (open) by itself.
+
+      She
+      <select data-answer="was trying"><option value="">Choose...</option><option>tried</option><option>was trying</option><option>were trying</option></select>
+      (try) to run away when she
+      <select data-answer="saw"><option value="">Choose...</option><option>was seeing</option><option>saw</option><option>see</option></select>
+      (see) a little girl in the doorway. The girl
+      <select data-answer="was holding"><option value="">Choose...</option><option>held</option><option>was holding</option><option>were holding</option></select>
+      (hold) a photograph. Emma
+      <select data-answer="recognized"><option value="">Choose...</option><option>was recognizing</option><option>recognized</option><option>recognize</option></select>
+      (recognize) the face in it: her own.
+
+      At that moment, the phone
+      <select data-answer="rang"><option value="">Choose...</option><option>was ringing</option><option>rang</option><option>ring</option></select>
+      (ring) again. The voice said, “Now look behind you.” Emma
+      <select data-answer="looked"><option value="">Choose...</option><option>was looking</option><option>looked</option><option>look</option></select>
+      (look) at the dark window. Her reflection
+      <select data-answer="was smiling"><option value="">Choose...</option><option>smiled</option><option>was smiling</option><option>were smiling</option></select>
+      (smile), but Emma wasn't.
+    </div>
+
+    <div class="actions">
+      <button class="primary" id="check">Check my answers</button>
+      <button class="secondary" id="show">Show answers</button>
+      <button class="secondary" id="reset">Try again</button>
+    </div>
+    <div class="result" id="result" aria-live="polite"></div>
+    <p class="hint">Tip: Use the <strong>Simple Past</strong> for completed actions and the <strong>Past Progressive</strong> for actions in progress at a specific moment or when another action happened.</p>
+    <div class="grammar">
+      <div><strong>Simple Past</strong>Subject + past form<br><em>She heard a noise.</em></div>
+      <div><strong>Past Progressive</strong>was / were + verb-ing<br><em>The wind was blowing.</em></div>
+    </div>
+  </section>
+  <footer>English class activity · Read, choose, check, and discuss the ending.</footer>
+</main>
+<script>
+  const selects = [...document.querySelectorAll('select[data-answer]')];
+  const result = document.getElementById('result');
+
+  document.getElementById('check').addEventListener('click', () => {
+    let correct = 0;
+    let unanswered = 0;
+    selects.forEach(select => {
+      select.classList.remove('correct', 'incorrect');
+      if (!select.value) { unanswered++; return; }
+      if (select.value === select.dataset.answer) {
+        correct++;
+        select.classList.add('correct');
+      } else {
+        select.classList.add('incorrect');
+      }
+    });
+    result.textContent = `Your score: ${correct} / ${selects.length}.${unanswered ? ` You still have ${unanswered} unanswered gap(s).` : correct === selects.length ? ' Excellent work!' : ' Review the highlighted answers and try again.'}`;
+    result.style.color = correct === selects.length ? '#8de0c2' : '#f4f1f7';
+  });
+
+  document.getElementById('show').addEventListener('click', () => {
+    selects.forEach(select => {
+      select.value = select.dataset.answer;
+      select.classList.remove('incorrect');
+      select.classList.add('correct');
+    });
+    result.textContent = 'All answers are shown. Can you explain why each tense is used?';
+    result.style.color = '#8de0c2';
+  });
+
+  document.getElementById('reset').addEventListener('click', () => {
+    selects.forEach(select => {
+      select.value = '';
+      select.classList.remove('correct', 'incorrect');
+    });
+    result.textContent = '';
+  });
+</script>
+</body>
+</html>
